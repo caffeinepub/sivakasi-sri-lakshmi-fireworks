@@ -1,2 +1,3 @@
-# sivakasi-sri-lakshmi-fireworks
-Exported from Caffeine project: Sivakasi Sri Lakshmi Fireworks
+## Sivakasi Sri Lakshmi Fireworks
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

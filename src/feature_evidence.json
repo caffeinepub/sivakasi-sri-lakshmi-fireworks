@@ -1,0 +1,276 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-the-full-multi-page-website-for-sivakasi-sri-lakshmi-fireworks-with-these-routes-pages-home-products-menu-cart-checkout-about-us-customer-service-support-contact-us-safety-legal-ensure-easy-navigation-with-a-responsive-header-nav-and-footer-present-across-the-site",
+      "featureTitle": "Implement the full multi-page website for “Sivakasi Sri Lakshmi Fireworks” with these routes/pages: Home, Products/Menu, Cart, Checkout, About Us, Customer Service/Support, Contact Us, Safety & Legal. Ensure easy navigation with a responsive header/nav and footer present across the site.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/CartPage.tsx",
+        "frontend/src/pages/CheckoutPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx",
+        "frontend/src/pages/SafetyLegalPage.tsx",
+        "frontend/src/pages/SupportPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-festive-visual-theme-across-the-entire-site-colors-typography-spacing-components-aligned-to-festive-colors-red-yellow-gold-with-a-clean-modern-layout-ensure-consistent-styling-and-mobile-responsiveness-throughout",
+      "featureTitle": "Apply a cohesive festive visual theme across the entire site (colors, typography, spacing, components) aligned to “Festive colors: red, yellow, gold” with a clean modern layout; ensure consistent styling and mobile responsiveness throughout.",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-home-index-page-with-a-festive-hero-banner-diwali-fireworks-visuals-the-welcome-message-welcome-to-sivakasi-sri-lakshmi-fireworks-premium-quality-crackers-at-best-prices-highlight-bullets-100-sivakasi-made-crackers-safe-eco-friendly-products-wholesale-retail-orders-accepted-doorstep-delivery-available-and-cta-buttons-shop-now-view-crackers-list-contact-us-include-an-offer-banner-section-for-diwali-offers-a-customer-reviews-section-and-social-media-links-whatsapp-instagram",
+      "featureTitle": "Create the Home/Index page with: a festive hero banner (Diwali/fireworks visuals), the welcome message “Welcome to Sivakasi Sri Lakshmi Fireworks – Premium Quality Crackers at Best Prices”, highlight bullets (100% Sivakasi made crackers; Safe & eco-friendly products; Wholesale & retail orders accepted; Doorstep delivery available), and CTA buttons: “Shop Now”, “View Crackers List”, “Contact Us”. Include an offer banner section for Diwali offers, a customer reviews section, and social media links (WhatsApp, Instagram).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-products-menu-page-showing-categorized-product-listings-with-images-price-short-description-quantity-selector-and-an-add-to-cart-button-for-each-product-categories-must-include-flower-pots-sparklers-chakkars-rockets-bombs-fancy-crackers-kids-crackers-gift-boxes-new-arrivals",
+      "featureTitle": "Implement the Products/Menu page showing categorized product listings with images, price, short description, quantity selector, and an “Add to Cart” button for each product. Categories must include: Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/pages/ProductsPage.tsx",
+        "frontend/src/state/CartProvider.tsx",
+        "frontend/src/state/cart.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-cart-page-to-show-selected-items-with-quantity-increase-decrease-controls-total-price-calculation-an-apply-coupon-option-and-a-proceed-to-checkout-button-that-navigates-to-the-checkout-page",
+      "featureTitle": "Implement the Cart page to show selected items with quantity increase/decrease controls, total price calculation, an “Apply coupon” option, and a “Proceed to checkout” button that navigates to the Checkout page.",
+      "files": [
+        "frontend/src/pages/CartPage.tsx",
+        "frontend/src/state/cart.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-checkout-page-with-a-customer-details-form-name-phone-address-pincode-delivery-options-and-payment-options-ui-cash-on-delivery-upi-debit-credit-card-on-submit-show-an-order-confirmation-message-and-record-the-order-in-the-backend-canister-no-real-payment-gateway-integration",
+      "featureTitle": "Implement the Checkout page with a customer details form (Name, Phone, Address, Pincode), delivery options, and payment options UI (Cash on Delivery, UPI, Debit/Credit Card). On submit, show an order confirmation message and record the order in the backend canister (no real payment gateway integration).",
+      "files": [
+        "frontend/src/pages/CheckoutPage.tsx",
+        "frontend/src/state/cart.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-about-us-page-containing-the-provided-business-description-content-verbatim-with-minor-formatting-only",
+      "featureTitle": "Create the About Us page containing the provided business description content verbatim (with minor formatting only).",
+      "files": [
+        "frontend/src/pages/AboutPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-customer-service-support-page-with-contact-number-placeholder-if-not-provided-whatsapp-chat-button-placeholder-link-if-not-provided-email-support-removed-and-an-faq-section-containing-is-home-delivery-available-do-you-sell-wholesale-are-crackers-safe-and-certified-what-are-delivery-timelines",
+      "featureTitle": "Create the Customer Service/Support page with: contact number (placeholder if not provided), WhatsApp chat button (placeholder link if not provided), email support removed, and an FAQ section containing: “Is home delivery available?”, “Do you sell wholesale?”, “Are crackers safe and certified?”, “What are delivery timelines?”.",
+      "files": [
+        "frontend/src/pages/SupportPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-contact-us-page-including-address-sivakasi-tamil-nadu-phone-number-placeholder-if-not-provided-email-removed-a-google-map-embed-for-sivakasi-and-a-contact-form-that-stores-submissions-in-the-backend-canister-for-later-viewing-no-email-sending",
+      "featureTitle": "Create the Contact Us page including: Address “Sivakasi, Tamil Nadu”, phone number placeholder if not provided, email removed, a Google Map embed for Sivakasi, and a contact form that stores submissions in the backend canister for later viewing (no email sending).",
+      "files": [
+        "frontend/src/pages/ContactPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-safety-legal-page-with-fireworks-safety-tips-a-government-regulations-disclaimer-and-the-statement-fireworks-should-be-used-responsibly-under-adult-supervision",
+      "featureTitle": "Create the Safety & Legal page with fireworks safety tips, a government regulations disclaimer, and the statement: “Fireworks should be used responsibly under adult supervision”.",
+      "files": [
+        "frontend/src/pages/SafetyLegalPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-seo-settings-across-pages-set-meta-title-to-best-sivakasi-crackers-online-sri-lakshmi-fireworks-and-meta-description-to-buy-premium-sivakasi-crackers-online-at-best-price-retail-wholesale-orders-accepted-ensure-visible-on-initial-load-and-include-keyword-targeted-headings-body-text-using-sivakasi-crackers-buy-crackers-online-fireworks-sivakasi",
+      "featureTitle": "Implement SEO settings across pages: set meta title to “Best Sivakasi Crackers Online | Sri Lakshmi Fireworks” and meta description to “Buy premium Sivakasi crackers online at best price. Retail & wholesale orders accepted.” Ensure visible on initial load and include keyword-targeted headings/body text using: “Sivakasi crackers”, “buy crackers online”, “fireworks Sivakasi”.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-explicitly-remove-omit-all-email-based-features-from-the-website-no-newsletter-signup-ui-no-email-support-ui-and-no-email-sending-integration-anywhere-in-the-frontend-or-backend",
+      "featureTitle": "Explicitly remove/omit all email-based features from the website: no newsletter signup UI, no email support UI, and no email sending/integration anywhere in the frontend or backend.",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/SupportPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-required-static-images-as-generated-assets-and-render-them-in-the-ui-place-generated-images-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend",
+      "featureTitle": "Add required static images as generated assets and render them in the UI (place generated images under frontend/public/assets/generated and reference them directly from the frontend).",
+      "files": [
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

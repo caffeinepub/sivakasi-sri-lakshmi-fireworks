@@ -1,0 +1,362 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Festive multi-page e-commerce frontend for Sivakasi Sri Lakshmi Fireworks (no email)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement multi-page routing (Home, Products, Cart, Checkout, About, Support, Contact, Safety & Legal) with responsive header/nav and site-wide footer.",
+      "acceptanceCriteria": [
+        "All listed pages are accessible via navigation links and render without errors on mobile and desktop widths.",
+        "Navigation highlights the active page and remains usable on small screens (collapsible menu or equivalent).",
+        "A site-wide footer exists with at least basic business identity and social links section (links may be placeholders if not provided)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app shell with route wiring for Home, Products/Menu, Cart, Checkout, About Us, Customer Service/Support, Contact Us, Safety & Legal, and shared Layout usage (header/footer)."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a shared Layout component that renders a responsive header/nav with active-link styling and a site-wide footer with business identity and social links section. Use shadcn-ui components (e.g., Navigation/Menu/Button/Sheet patterns as available) to support responsive navigation. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the Home page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "create",
+          "description": "Create the Products/Menu page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "create",
+          "description": "Create the Cart page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "create",
+          "description": "Create the Checkout page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create the About Us page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/SupportPage.tsx",
+          "operation": "create",
+          "description": "Create the Customer Service/Support page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "create",
+          "description": "Create the Contact Us page route component and ensure it is connected to the main router (no orphan page)."
+        },
+        {
+          "path": "frontend/src/pages/SafetyLegalPage.tsx",
+          "operation": "create",
+          "description": "Create the Safety & Legal page route component and ensure it is connected to the main router (no orphan page)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply a cohesive festive (red/yellow/gold) clean modern theme with consistent typography/spacing and mobile responsiveness.",
+      "acceptanceCriteria": [
+        "The UI consistently uses a festive palette dominated by red/yellow/gold and avoids a default/unstyled look.",
+        "Typography and spacing are consistent across pages (headings, body, buttons, cards).",
+        "All pages are mobile responsive with no horizontal overflow and readable text at common breakpoints."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create/update global styles (Tailwind layers and CSS variables if applicable) to implement a festive red/yellow/gold palette, consistent typography, and baseline spacing; ensure responsive defaults and no horizontal overflow."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions (colors/radius/shadows as needed) to support the festive palette and consistent component styling across pages."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Apply consistent spacing/typography and festive styling tokens for the header/footer, ensuring mobile responsiveness (including a collapsible menu on small screens). Use shadcn-ui components where appropriate. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build the Home page with festive hero, exact welcome message, highlights, CTAs, offer banner, reviews, and WhatsApp/Instagram links (no newsletter UI).",
+      "acceptanceCriteria": [
+        "Home page displays the exact welcome message text provided.",
+        "Hero includes a festive fireworks/Diwali visual background and at least one clear CTA above the fold.",
+        "CTA buttons navigate to Products/Menu (Shop Now, View Crackers List) and Contact Us (Contact Us).",
+        "Offer banner, reviews section, and WhatsApp/Instagram links render on Home.",
+        "No newsletter signup UI is present anywhere on the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Implement Home page sections: hero using frontend/public/assets/generated/hero-fireworks.dim_1920x800.png, exact welcome message text, highlight bullets, CTA buttons wired to Products and Contact routes, Diwali offer banner, customer reviews, and WhatsApp/Instagram links; ensure no newsletter signup UI exists."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure CTA navigation targets are wired and stable (Products/Menu and Contact routes exist and are reachable)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement Products/Menu page with required categories, product cards (image/name/description/price/quantity selector), and Add to Cart backed by backend product data.",
+      "acceptanceCriteria": [
+        "All required categories are visible on the Products page and contain at least one sample product each (until real inventory is provided).",
+        "Each product card shows image, name, description, price, quantity selector, and Add to Cart.",
+        "Adding a product updates the cart state and cart indicator/count (if present).",
+        "Product data is served from the backend canister (not hardcoded only in the UI)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Fetch product catalog from the backend canister via the existing frontend actor, group by category, render required categories (Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals), and display product cards with image/name/description/price, quantity selector, and Add to Cart."
+        },
+        {
+          "path": "frontend/src/state/cart.ts",
+          "operation": "create",
+          "description": "Create a cart state module (types, add/update/remove, compute totals) that can be shared across Products/Cart/Checkout and supports cart indicator/count."
+        },
+        {
+          "path": "frontend/src/state/CartProvider.tsx",
+          "operation": "create",
+          "description": "Create a CartProvider (React context) to expose cart state/actions throughout the app, enabling Add to Cart from Products and quantity adjustments elsewhere."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap the routed application in CartProvider so cart state persists across page navigation."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable ProductCard component for listing products with quantity selector and Add to Cart. Use shadcn-ui components (e.g., Card/Button/Input) for consistent UI. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement Cart page with editable item quantities, totals, coupon option, and navigation to Checkout.",
+      "acceptanceCriteria": [
+        "Cart lists items with per-item totals and overall total that updates when quantities change.",
+        "Coupon input exists and applying/removing a coupon updates the displayed total (use a simple deterministic coupon rule for MVP).",
+        "Proceed to checkout navigates to Checkout and preserves the cart contents."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "modify",
+          "description": "Render cart items from shared cart state with quantity increase/decrease controls, per-item totals, overall total, coupon input with deterministic rule (MVP), and a Proceed to checkout button wired to the Checkout route. Use shadcn-ui components for form controls/buttons. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/state/cart.ts",
+          "operation": "modify",
+          "description": "Add coupon support (apply/remove, derived discounted total) and helper functions to compute per-item totals and overall totals."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement Checkout form with validation, delivery/payment option selections (UI-only), submit to backend order creation, and show confirmation with order id/receipt.",
+      "acceptanceCriteria": [
+        "Checkout form validates required fields (Name, Phone, Address, Pincode) before submission.",
+        "User can select one delivery option and one payment option (UI only).",
+        "Submitting creates an order record in the backend and returns an order id/receipt shown in the confirmation message.",
+        "No third-party payment processing is implemented; card/UPI are presented as UI options only."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "modify",
+          "description": "Implement Checkout UI: customer details form (Name/Phone/Address/Pincode) with required validation, delivery option selection, payment option selection (Cash on Delivery/UPI/Card as UI-only), submit order to backend via actor, and display an order confirmation message with returned order id/receipt."
+        },
+        {
+          "path": "frontend/src/components/CheckoutForm.tsx",
+          "operation": "create",
+          "description": "Create a CheckoutForm component that consumes cart state, performs client-side validation, and triggers backend order creation. Use shadcn-ui components (e.g., Input/Textarea/RadioGroup/Button/Alert) for consistent form UI. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/state/cart.ts",
+          "operation": "modify",
+          "description": "Add helper to transform cart items into backend order items (id/quantity/price) and compute totals in the expected bigint-friendly format for submission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create About Us page with provided business description content verbatim (minor formatting only).",
+      "acceptanceCriteria": [
+        "About page contains the full provided paragraph without changing its meaning.",
+        "Page is styled consistently with the rest of the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Implement About Us page content using the provided paragraph verbatim (minor formatting only) and align styling with global theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Support page with phone placeholder, WhatsApp chat button, FAQ section (4 questions), and ensure email support is removed.",
+      "acceptanceCriteria": [
+        "Support page shows a WhatsApp chat button and a contact phone display (may use placeholder values if the user has not provided real ones).",
+        "FAQ section displays all four questions listed.",
+        "No email support UI or mailto links exist anywhere on the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SupportPage.tsx",
+          "operation": "modify",
+          "description": "Implement Support page with phone placeholder, WhatsApp chat button (placeholder link if needed), and an FAQ section containing the four required questions; ensure no email support text/fields/links are present. Use shadcn-ui components (e.g., Accordion) for FAQ. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Create Contact page with address, phone placeholder, Google Map embed for Sivakasi, and a contact form that persists submissions to backend (no email).",
+      "acceptanceCriteria": [
+        "Contact page displays the address exactly as provided and includes an embedded map centered on Sivakasi, Tamil Nadu.",
+        "Contact form can be submitted and is persisted to the backend canister.",
+        "No email address field or email sending is implemented."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Implement Contact page with address exactly \"Sivakasi, Tamil Nadu\", phone placeholder, embedded Google Map centered on Sivakasi, and a contact form (name/phone/message) that submits to backend storage via actor; do not include email fields or email sending."
+        },
+        {
+          "path": "frontend/src/components/ContactForm.tsx",
+          "operation": "create",
+          "description": "Create a ContactForm component that validates required inputs and calls backend submission function; show success/failure UI. Use shadcn-ui components (e.g., Input/Textarea/Button/Alert) for consistent form UI. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create Safety & Legal page with safety tips, a government regulations disclaimer, and the exact responsibility statement.",
+      "acceptanceCriteria": [
+        "Safety & Legal page includes safety tips and a disclaimer section.",
+        "The exact quoted responsibility statement appears on the page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SafetyLegalPage.tsx",
+          "operation": "modify",
+          "description": "Implement Safety & Legal page content with fireworks safety tips, a government regulations disclaimer section, and include the exact statement: \"Fireworks should be used responsibly under adult supervision\"."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Implement SEO meta title/description and include keyword-targeted copy on Home and Products pages.",
+      "acceptanceCriteria": [
+        "The document title matches the provided meta title.",
+        "A meta description tag is present with the provided text.",
+        "At least the Home and Products pages contain natural-language usage of the provided keywords in headings and/or body content."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Set the initial document title to \"Best Sivakasi Crackers Online | Sri Lakshmi Fireworks\" and add a meta description tag with \"Buy premium Sivakasi crackers online at best price. Retail & wholesale orders accepted.\" so it is visible on initial load."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Add natural-language keyword usage (\"Sivakasi crackers\", \"buy crackers online\", \"fireworks Sivakasi\") in headings/body text while preserving the exact required welcome message."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Add natural-language keyword usage (\"Sivakasi crackers\", \"buy crackers online\", \"fireworks Sivakasi\") in headings/body text and ensure it reads naturally for shoppers."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Ensure all email-based features are omitted across the site (no newsletter, no email support/contact, no email integrations).",
+      "acceptanceCriteria": [
+        "No newsletter signup section exists on any page.",
+        "No email support section exists on Support or Contact pages.",
+        "No backend code attempts to send email or integrate with an email provider."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Ensure the Home page has no newsletter signup UI (remove/avoid any newsletter sections) while keeping offer banner, reviews, and social links."
+        },
+        {
+          "path": "frontend/src/pages/SupportPage.tsx",
+          "operation": "modify",
+          "description": "Ensure there is no email support UI, no email address displayed, and no mailto links on the Support page."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Ensure there is no email field, no email address displayed, and no mailto links on the Contact page; form remains name/phone/message only."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Ensure global header/footer contain no email addresses or mailto links; keep social links section limited to non-email channels (e.g., WhatsApp/Instagram placeholders)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Add required generated static images under frontend/public/assets/generated and render them in the UI without backend serving.",
+      "acceptanceCriteria": [
+        "The Home hero uses a generated festive banner image from frontend/public/assets/generated.",
+        "Products display images (generated placeholders are acceptable) from frontend/public/assets/generated.",
+        "No generated images are served through the backend canister."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/hero-fireworks.dim_1920x800.png",
+          "operation": "create",
+          "description": "Add the generated festive Diwali/fireworks hero banner image asset (red/yellow/gold palette) as a static file."
+        },
+        {
+          "path": "frontend/public/assets/generated/category-icons-set.dim_2048x2048.png",
+          "operation": "create",
+          "description": "Add the generated set of 9 category illustrations/icons as a static file (used as a source for category visuals where needed)."
+        },
+        {
+          "path": "frontend/public/assets/generated/product-placeholder.dim_800x800.png",
+          "operation": "create",
+          "description": "Add the generated generic product placeholder image as a static file for products missing specific images."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Wire frontend/public/assets/generated/hero-fireworks.dim_1920x800.png into the hero banner UI (as a static public asset reference)."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure product cards render product images from backend-provided imageUrl when available, otherwise fall back to frontend/public/assets/generated/product-placeholder.dim_800x800.png; optionally use frontend/public/assets/generated/category-icons-set.dim_2048x2048.png for category header visuals."
+        }
+      ]
+    }
+  ]
+}

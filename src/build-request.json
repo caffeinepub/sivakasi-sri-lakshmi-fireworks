@@ -1,0 +1,301 @@
+{
+  "kind": "build_request",
+  "title": "Full festive e-commerce website for Sivakasi Sri Lakshmi Fireworks (no email features)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement the full multi-page website for “Sivakasi Sri Lakshmi Fireworks” with these routes/pages: Home, Products/Menu, Cart, Checkout, About Us, Customer Service/Support, Contact Us, Safety & Legal. Ensure easy navigation with a responsive header/nav and footer present across the site.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Yes I need the full website which was described earlier"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All listed pages are accessible via navigation links and render without errors on mobile and desktop widths.",
+        "Navigation highlights the active page and remains usable on small screens (collapsible menu or equivalent).",
+        "A site-wide footer exists with at least basic business identity and social links section (links may be placeholders if not provided)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply a cohesive festive visual theme across the entire site (colors, typography, spacing, components) aligned to “Festive colors: red, yellow, gold” with a clean modern layout; ensure consistent styling and mobile responsiveness throughout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Festive colors: red, yellow, gold\nClean and modern layout\nMobile responsive"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The UI consistently uses a festive palette dominated by red/yellow/gold and avoids a default/unstyled look.",
+        "Typography and spacing are consistent across pages (headings, body, buttons, cards).",
+        "All pages are mobile responsive with no horizontal overflow and readable text at common breakpoints."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create the Home/Index page with: a festive hero banner (Diwali/fireworks visuals), the welcome message “Welcome to Sivakasi Sri Lakshmi Fireworks – Premium Quality Crackers at Best Prices”, highlight bullets (100% Sivakasi made crackers; Safe & eco-friendly products; Wholesale & retail orders accepted; Doorstep delivery available), and CTA buttons: “Shop Now”, “View Crackers List”, “Contact Us”. Include an offer banner section for Diwali offers, a customer reviews section, and social media links (WhatsApp, Instagram).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "1️⃣ Home / Index Page\nCreate a visually attractive homepage with:\nHero banner with festive theme (Diwali, fireworks visuals)\nWelcome message:\n“Welcome to Sivakasi Sri Lakshmi Fireworks – Premium Quality Crackers at Best Prices”\nHighlights:\n100% Sivakasi made crackers\nSafe & eco-friendly products\nWholesale & retail orders accepted\nDoorstep delivery available\nCall-to-action buttons:\n“Shop Now”\n“View Crackers List”\n“Contact Us”",
+          "🔔 Extra Features\nOffer banner (Diwali offers)\nNewsletter signup\nCustomer reviews section\nSocial media links (WhatsApp, Instagram)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page displays the exact welcome message text provided.",
+        "Hero includes a festive fireworks/Diwali visual background and at least one clear CTA above the fold.",
+        "CTA buttons navigate to Products/Menu (Shop Now, View Crackers List) and Contact Us (Contact Us).",
+        "Offer banner, reviews section, and WhatsApp/Instagram links render on Home.",
+        "No newsletter signup UI is present anywhere on the site."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement the Products/Menu page showing categorized product listings with images, price, short description, quantity selector, and an “Add to Cart” button for each product. Categories must include: Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "2️⃣ Products / Menu Page\nCreate a categorized product menu with images, prices, and descriptions.\nCategories:\nFlower Pots\nSparklers\nChakkars\nRockets\nBombs\nFancy Crackers\nKids Crackers\nGift Boxes\nNew Arrivals\nEach product should include:\nProduct image\nProduct name\nShort description\nPrice\nQuantity selector\n“Add to Cart” button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All required categories are visible on the Products page and contain at least one sample product each (until real inventory is provided).",
+        "Each product card shows image, name, description, price, quantity selector, and Add to Cart.",
+        "Adding a product updates the cart state and cart indicator/count (if present).",
+        "Product data is served from the backend canister (not hardcoded only in the UI)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement the Cart page to show selected items with quantity increase/decrease controls, total price calculation, an “Apply coupon” option, and a “Proceed to checkout” button that navigates to the Checkout page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "3️⃣ Cart Page\nShow selected items\nQuantity increase/decrease\nTotal price calculation\nApply coupon option\nProceed to checkout button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cart lists items with per-item totals and overall total that updates when quantities change.",
+        "Coupon input exists and applying/removing a coupon updates the displayed total (use a simple deterministic coupon rule for MVP).",
+        "Proceed to checkout navigates to Checkout and preserves the cart contents."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement the Checkout page with a customer details form (Name, Phone, Address, Pincode), delivery options, and payment options UI (Cash on Delivery, UPI, Debit/Credit Card). On submit, show an order confirmation message and record the order in the backend canister (no real payment gateway integration).",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "4️⃣ Checkout Page\nInclude:\nCustomer details form (Name, Phone, Address, Pincode)\nDelivery options\nPayment options:\nCash on Delivery\nUPI\nDebit/Credit Card\nOrder confirmation message"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Checkout form validates required fields (Name, Phone, Address, Pincode) before submission.",
+        "User can select one delivery option and one payment option (UI only).",
+        "Submitting creates an order record in the backend and returns an order id/receipt shown in the confirmation message.",
+        "No third-party payment processing is implemented; card/UPI are presented as UI options only."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create the About Us page containing the provided business description content verbatim (with minor formatting only).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "5️⃣ About Us Page\nContent:\nSivakasi Sri Lakshmi Fireworks is a trusted crackers shop based in Sivakasi, the fireworks capital of India. We provide high-quality, safe, and affordable crackers for all festivals and celebrations. With years of experience, we ensure customer satisfaction, timely delivery, and genuine Sivakasi products."
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page contains the full provided paragraph without changing its meaning.",
+        "Page is styled consistently with the rest of the site."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create the Customer Service/Support page with: contact number (placeholder if not provided), WhatsApp chat button (placeholder link if not provided), email support removed, and an FAQ section containing: “Is home delivery available?”, “Do you sell wholesale?”, “Are crackers safe and certified?”, “What are delivery timelines?”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "6️⃣ Customer Service / Support Page\nInclude:\nContact number\nWhatsApp chat button\nEmail support\nFAQ section:\nIs home delivery available?\nDo you sell wholesale?\nAre crackers safe and certified?\nWhat are delivery timelines?",
+          "Proceed without email fratures"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Support page shows a WhatsApp chat button and a contact phone display (may use placeholder values if the user has not provided real ones).",
+        "FAQ section displays all four questions listed.",
+        "No email support UI or mailto links exist anywhere on the site."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Create the Contact Us page including: Address “Sivakasi, Tamil Nadu”, phone number placeholder if not provided, email removed, a Google Map embed for Sivakasi, and a contact form that stores submissions in the backend canister for later viewing (no email sending).",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "7️⃣ Contact Us Page\nInclude:\nAddress: Sivakasi, Tamil Nadu\nPhone number\nEmail ID\nGoogle Map embed\nContact form",
+          "Proceed without email fratures"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact page displays the address exactly as provided and includes an embedded map centered on Sivakasi, Tamil Nadu.",
+        "Contact form can be submitted and is persisted to the backend canister.",
+        "No email address field or email sending is implemented."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Create the Safety & Legal page with fireworks safety tips, a government regulations disclaimer, and the statement: “Fireworks should be used responsibly under adult supervision”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "8️⃣ Safety & Legal Page\nInclude safety instructions:\nFireworks safety tips\nGovernment regulations disclaimer\n“Fireworks should be used responsibly under adult supervision”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Safety & Legal page includes safety tips and a disclaimer section.",
+        "The exact quoted responsibility statement appears on the page."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Implement SEO settings across pages: set meta title to “Best Sivakasi Crackers Online | Sri Lakshmi Fireworks” and meta description to “Buy premium Sivakasi crackers online at best price. Retail & wholesale orders accepted.” Ensure visible on initial load and include keyword-targeted headings/body text using: “Sivakasi crackers”, “buy crackers online”, “fireworks Sivakasi”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "🔍 SEO Settings\nMeta title: “Best Sivakasi Crackers Online | Sri Lakshmi Fireworks”\nMeta description: “Buy premium Sivakasi crackers online at best price. Retail & wholesale orders accepted.”\nUse keywords: Sivakasi crackers, buy crackers online, fireworks Sivakasi"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The document title matches the provided meta title.",
+        "A meta description tag is present with the provided text.",
+        "At least the Home and Products pages contain natural-language usage of the provided keywords in headings and/or body content."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Backend canister: provide APIs and stable storage for (a) product catalog (categories + products), (b) cart-independent order creation (order items, quantities, totals, customer details, delivery option, payment option, timestamp), and (c) contact form submissions. Use a simple MVP data model suitable for a single-actor Motoko canister.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Create Products/Menu page with categorized product listings...",
+          "Implement Checkout page ... + order confirmation",
+          "Contact form"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes query method(s) to fetch product categories/products used by the frontend.",
+        "Backend exposes an update method to create an order and returns an order id.",
+        "Backend exposes an update method to store contact form submissions and query method(s) to retrieve them (for future admin use).",
+        "Data persists across canister upgrades using stable variables/structures as appropriate for Motoko."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Explicitly remove/omit all email-based features from the website: no newsletter signup UI, no email support UI, and no email sending/integration anywhere in the frontend or backend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Proceed without email fratures",
+          "I can build the full website as described earlier, with all email features removed."
+        ]
+      },
+      "acceptanceCriteria": [
+        "No newsletter signup section exists on any page.",
+        "No email support section exists on Support or Contact pages.",
+        "No backend code attempts to send email or integrate with an email provider."
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Add required static images as generated assets and render them in the UI (place generated images under frontend/public/assets/generated and reference them directly from the frontend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Hero banner with festive theme (Diwali, fireworks visuals)",
+          "Create a categorized product menu with images"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Home hero uses a generated festive banner image from frontend/public/assets/generated.",
+        "Products display images (generated placeholders are acceptable) from frontend/public/assets/generated.",
+        "No generated images are served through the backend canister."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Backend must remain a single Motoko actor (all logic in backend/main.mo); only add a migration file if state upgrades require it.",
+    "Do not edit any files under frontend/src/components/ui or other immutablePaths provided by the system; compose/reuse them instead.",
+    "No third-party email integrations; email features must be omitted entirely.",
+    "No real payment gateway integration; payment methods are UI-only selections."
+  ],
+  "nonGoals": [
+    "Internet Identity login/account management.",
+    "Admin dashboard for managing products/orders (beyond backend storage APIs).",
+    "Real-time order tracking or notifications.",
+    "Integration with external databases or third-party services (payments, messaging, email).",
+    "Shipping carrier integration or live delivery ETA."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Festive Diwali/fireworks hero banner with red/yellow/gold palette (hero-fireworks.dim_1920x800.png)",
+      "Set of 9 simple product category illustrations/icons, one per category, consistent style on transparent background: Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals (category-icons-set.dim_2048x2048.png)",
+      "Generic product placeholder image in festive style (product-placeholder.dim_800x800.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

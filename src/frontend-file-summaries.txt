@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup for all pages (Home, Products, Cart, Checkout, About, Support, Contact, Safety) wrapped in CartProvider for global cart state management.",
+  "frontend/src/components/Layout.tsx": "Shared layout component with festive-themed sticky header navigation, mobile-responsive menu using Sheet, cart indicator badge, and footer with business info, quick links, social media icons, and caffeine.ai attribution.",
+  "frontend/src/pages/HomePage.tsx": "Home page featuring hero banner with fireworks background, welcome message, highlight cards, Diwali offer banner, customer reviews section, and CTA buttons linking to products and contact pages.",
+  "frontend/src/pages/ProductsPage.tsx": "Products catalog page displaying categorized Sivakasi crackers (9 categories) fetched from backend, with ProductCard components for each item and SEO-optimized headings.",
+  "frontend/src/pages/CartPage.tsx": "Shopping cart page showing cart items with quantity controls, subtotal/discount/total calculations, coupon application (DIWALI10 for 10% off), and checkout navigation.",
+  "frontend/src/pages/CheckoutPage.tsx": "Checkout page with customer details form (name/phone/address/pincode), delivery and payment option selectors using proper enum values from backend, order submission to backend, and success confirmation with order ID display.",
+  "frontend/src/pages/AboutPage.tsx": "About Us page with business description, company values cards (Quality, Safety, Customer First, Fast Delivery), and \"Why Choose Us\" section highlighting key benefits.",
+  "frontend/src/pages/SupportPage.tsx": "Customer support page with phone contact, WhatsApp chat button, and FAQ accordion covering delivery, wholesale, safety certification, and delivery timelines.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with address/phone display, embedded Google Maps for Sivakasi location, and contact form that submits to backend with success/error feedback.",
+  "frontend/src/pages/SafetyLegalPage.tsx": "Safety and legal information page with fireworks safety tips list, government regulations disclaimer, and prominent responsibility statement about adult supervision.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component displaying product image, name, description, price with discount badge, quantity selector, and add-to-cart functionality with visual feedback.",
+  "frontend/src/state/cart.ts": "Cart state management logic with pure functions for adding/updating/removing items, calculating totals, applying/removing coupons (DIWALI10), and clearing cart.",
+  "frontend/src/state/CartProvider.tsx": "React context provider for cart state with localStorage persistence, exposing cart operations (add/update/remove items, coupon management, totals) to all components.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for fetching products from backend with proper actor dependency and loading state management.",
+  "frontend/src/index.css": "Global styles with festive OKLCH color system (red/yellow/gold palette), custom festive color utilities, and consistent design tokens for light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with festive color palette (red/orange/gold), custom shadows, Inter font family, and design tokens matching the festive theme.",
+  "frontend/index.html": "HTML entry point with SEO meta tags (title, description, keywords) optimized for \"Sivakasi crackers\" and \"buy crackers online\" search terms."
+}

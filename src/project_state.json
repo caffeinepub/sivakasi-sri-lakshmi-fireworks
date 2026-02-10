@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a mobile-responsive, festive-themed e-commerce website for “Sivakasi Sri Lakshmi Fireworks” with product catalog, cart/checkout (UI for payments), informational pages, SEO, and extra marketing features; proceed without any email-based features (no email support or newsletter).",
+  "architectural_notes": [
+    "Email-based features (email support, newsletter signup) are excluded due to account limitations."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Festive Diwali/fireworks hero banner with red/yellow/gold palette (hero-fireworks.dim_1920x800.png)\n- Set of 9 simple product category illustrations/icons, one per category, consistent style on transparent background: Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals (category-icons-set.dim_2048x2048.png)\n- Generic product placeholder image in festive style (product-placeholder.dim_800x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-the-full-multi-page-website-for-sivakasi-sri-lakshmi-fireworks-with-these-routes-pages-home-products-menu-cart-checkout-about-us-customer-service-support-contact-us-safety-legal-ensure-easy-navigation-with-a-responsive-header-nav-and-footer-present-across-the-site",
+      "title": "Implement the full multi-page website for “Sivakasi Sri Lakshmi Fireworks” with these routes/pages: Home, Products/Menu, Cart, Checkout, About Us, Customer Service/Support, Contact Us, Safety & Legal. Ensure easy navigation with a responsive header/nav and footer present across the site.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-festive-visual-theme-across-the-entire-site-colors-typography-spacing-components-aligned-to-festive-colors-red-yellow-gold-with-a-clean-modern-layout-ensure-consistent-styling-and-mobile-responsiveness-throughout",
+      "title": "Apply a cohesive festive visual theme across the entire site (colors, typography, spacing, components) aligned to “Festive colors: red, yellow, gold” with a clean modern layout; ensure consistent styling and mobile responsiveness throughout.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-home-index-page-with-a-festive-hero-banner-diwali-fireworks-visuals-the-welcome-message-welcome-to-sivakasi-sri-lakshmi-fireworks-premium-quality-crackers-at-best-prices-highlight-bullets-100-sivakasi-made-crackers-safe-eco-friendly-products-wholesale-retail-orders-accepted-doorstep-delivery-available-and-cta-buttons-shop-now-view-crackers-list-contact-us-include-an-offer-banner-section-for-diwali-offers-a-customer-reviews-section-and-social-media-links-whatsapp-instagram",
+      "title": "Create the Home/Index page with: a festive hero banner (Diwali/fireworks visuals), the welcome message “Welcome to Sivakasi Sri Lakshmi Fireworks – Premium Quality Crackers at Best Prices”, highlight bullets (100% Sivakasi made crackers; Safe & eco-friendly products; Wholesale & retail orders accepted; Doorstep delivery available), and CTA buttons: “Shop Now”, “View Crackers List”, “Contact Us”. Include an offer banner section for Diwali offers, a customer reviews section, and social media links (WhatsApp, Instagram).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-products-menu-page-showing-categorized-product-listings-with-images-price-short-description-quantity-selector-and-an-add-to-cart-button-for-each-product-categories-must-include-flower-pots-sparklers-chakkars-rockets-bombs-fancy-crackers-kids-crackers-gift-boxes-new-arrivals",
+      "title": "Implement the Products/Menu page showing categorized product listings with images, price, short description, quantity selector, and an “Add to Cart” button for each product. Categories must include: Flower Pots, Sparklers, Chakkars, Rockets, Bombs, Fancy Crackers, Kids Crackers, Gift Boxes, New Arrivals.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-cart-page-to-show-selected-items-with-quantity-increase-decrease-controls-total-price-calculation-an-apply-coupon-option-and-a-proceed-to-checkout-button-that-navigates-to-the-checkout-page",
+      "title": "Implement the Cart page to show selected items with quantity increase/decrease controls, total price calculation, an “Apply coupon” option, and a “Proceed to checkout” button that navigates to the Checkout page.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-checkout-page-with-a-customer-details-form-name-phone-address-pincode-delivery-options-and-payment-options-ui-cash-on-delivery-upi-debit-credit-card-on-submit-show-an-order-confirmation-message-and-record-the-order-in-the-backend-canister-no-real-payment-gateway-integration",
+      "title": "Implement the Checkout page with a customer details form (Name, Phone, Address, Pincode), delivery options, and payment options UI (Cash on Delivery, UPI, Debit/Credit Card). On submit, show an order confirmation message and record the order in the backend canister (no real payment gateway integration).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-about-us-page-containing-the-provided-business-description-content-verbatim-with-minor-formatting-only",
+      "title": "Create the About Us page containing the provided business description content verbatim (with minor formatting only).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-customer-service-support-page-with-contact-number-placeholder-if-not-provided-whatsapp-chat-button-placeholder-link-if-not-provided-email-support-removed-and-an-faq-section-containing-is-home-delivery-available-do-you-sell-wholesale-are-crackers-safe-and-certified-what-are-delivery-timelines",
+      "title": "Create the Customer Service/Support page with: contact number (placeholder if not provided), WhatsApp chat button (placeholder link if not provided), email support removed, and an FAQ section containing: “Is home delivery available?”, “Do you sell wholesale?”, “Are crackers safe and certified?”, “What are delivery timelines?”.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-contact-us-page-including-address-sivakasi-tamil-nadu-phone-number-placeholder-if-not-provided-email-removed-a-google-map-embed-for-sivakasi-and-a-contact-form-that-stores-submissions-in-the-backend-canister-for-later-viewing-no-email-sending",
+      "title": "Create the Contact Us page including: Address “Sivakasi, Tamil Nadu”, phone number placeholder if not provided, email removed, a Google Map embed for Sivakasi, and a contact form that stores submissions in the backend canister for later viewing (no email sending).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-safety-legal-page-with-fireworks-safety-tips-a-government-regulations-disclaimer-and-the-statement-fireworks-should-be-used-responsibly-under-adult-supervision",
+      "title": "Create the Safety & Legal page with fireworks safety tips, a government regulations disclaimer, and the statement: “Fireworks should be used responsibly under adult supervision”.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-seo-settings-across-pages-set-meta-title-to-best-sivakasi-crackers-online-sri-lakshmi-fireworks-and-meta-description-to-buy-premium-sivakasi-crackers-online-at-best-price-retail-wholesale-orders-accepted-ensure-visible-on-initial-load-and-include-keyword-targeted-headings-body-text-using-sivakasi-crackers-buy-crackers-online-fireworks-sivakasi",
+      "title": "Implement SEO settings across pages: set meta title to “Best Sivakasi Crackers Online | Sri Lakshmi Fireworks” and meta description to “Buy premium Sivakasi crackers online at best price. Retail & wholesale orders accepted.” Ensure visible on initial load and include keyword-targeted headings/body text using: “Sivakasi crackers”, “buy crackers online”, “fireworks Sivakasi”.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-explicitly-remove-omit-all-email-based-features-from-the-website-no-newsletter-signup-ui-no-email-support-ui-and-no-email-sending-integration-anywhere-in-the-frontend-or-backend",
+      "title": "Explicitly remove/omit all email-based features from the website: no newsletter signup UI, no email support UI, and no email sending/integration anywhere in the frontend or backend.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-required-static-images-as-generated-assets-and-render-them-in-the-ui-place-generated-images-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend",
+      "title": "Add required static images as generated assets and render them in the UI (place generated images under frontend/public/assets/generated and reference them directly from the frontend).",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create Home page with festive hero banner, welcome message, highlights, and CTAs (Shop Now / View Crackers List / Contact Us)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Create Products/Menu page with categorized product listings (images, price, description, quantity selector, add to cart)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement Cart page (item list, quantity adjust, totals, coupon option, proceed to checkout)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Implement Checkout page with customer details form, delivery options, and payment options UI (COD/UPI/Card) + order confirmation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create About Us, Customer Support (WhatsApp button + FAQ), Contact Us (map embed + form), and Safety & Legal pages",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add extra site features: offer banner, customer reviews section, and social media links (WhatsApp/Instagram)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Apply design/UI requirements: festive colors (red/yellow/gold), clean modern layout, mobile responsive, easy navigation, fast loading",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add SEO settings: meta title/description and keyword targeting for Sivakasi crackers searches",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Backend canister: provide APIs and stable storage for (a) product catalog (categories + products), (b) cart-independent order creation (order items, quantities, totals, customer details, delivery option, payment option, timestamp), and (c) contact form submissions. Use a simple MVP data model suitable for a single-actor Motoko canister.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Sivakasi Sri Lakshmi Fireworks",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

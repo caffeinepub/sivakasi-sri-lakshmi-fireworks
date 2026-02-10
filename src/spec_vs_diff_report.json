@@ -1,0 +1,118 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-09T17:05:14.928Z",
+  "summary": "Diff adds a TanStack Router multi-page frontend (Home/Products/Cart/Checkout/About/Support/Contact/Safety) with a festive Tailwind theme and cart state, plus a Motoko backend with product/order/contact types and basic APIs. However, several specified requirements are missing or not evidenced: SEO meta tags, stable persistence across upgrades, backend retrieval APIs for contact submissions, and use of the required generated category icon set/assets. Also, Internet Identity/auth/admin access-control functionality was added despite being a non-goal.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "A site-wide footer exists with at least basic business identity and social links section.",
+      "reason": "Layout.tsx is truncated and shows header/nav, but no footer is visible in the provided diff evidence.",
+      "evidence": [
+        "frontend/src/components/Layout.tsx"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "All required categories are visible on the Products page and contain at least one sample product each (until real inventory is provided).",
+      "reason": "ProductsPage only renders a category section if `category.products.length > 0`; backend `getProducts()` returns `productCatalog.values()` but there is no evidence of catalog being populated by default (only an admin-only populateTestData exists). Thus categories may not appear and may not have sample products.",
+      "evidence": [
+        "frontend/src/pages/ProductsPage.tsx",
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "Backend exposes query method(s) to retrieve stored contact form submissions (for future admin use).",
+      "reason": "Backend shows `addContactUsForm` but no query/list method for contact submissions is present in the shown diff.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "requirement": "Implement SEO settings across pages: set meta title and meta description to the provided values.",
+      "reason": "No changes/evidence are shown for setting document title or adding a meta description tag (e.g., in index.html or a head-management setup).",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "requirement": "Backend data persists across canister upgrades using stable variables/structures as appropriate for Motoko.",
+      "reason": "Backend uses in-memory `Map.empty` for productCatalog/orders/contactUsSubmissions and `var` counters, but there is no evidence of `stable var` usage or preupgrade/postupgrade handling for persistence.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "requirement": "Backend exposes query method(s) to fetch product categories/products used by the frontend (categories + products).",
+      "reason": "Only `getProducts()` is evidenced; there is no explicit categories endpoint, and product categories appear to be hardcoded in the frontend.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/pages/ProductsPage.tsx"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "requirement": "Add required static images as generated assets under frontend/public/assets/generated (hero banner, category icon set, product placeholder) and reference them directly from the frontend.",
+      "reason": "Frontend references hero and product placeholder paths, but the diff summary does not provide evidence that the required image files were added under `frontend/public/assets/generated`, and the required category icons set is not used (categories use emoji icons instead).",
+      "evidence": [
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication provider and identity-dependent actor creation",
+      "reason": "BuildRequest explicitly lists Internet Identity login/account management as a non-goal, but the diff adds an InternetIdentityProvider hook and uses it to configure the backend actor.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Admin access control system with secret token initialization and admin-only populateTestData",
+      "reason": "BuildRequest does not request authorization/admin-token infrastructure; it also states no admin dashboard beyond storage APIs. The diff adds access control mixins and an admin-gated test-data population path.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/utils/urlParams.ts"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/ProductCard.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AboutPage.tsx",
+    "frontend/src/pages/CartPage.tsx",
+    "frontend/src/pages/CheckoutPage.tsx",
+    "frontend/src/pages/ContactPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/ProductsPage.tsx",
+    "frontend/src/pages/SafetyLegalPage.tsx",
+    "frontend/src/pages/SupportPage.tsx",
+    "frontend/src/state/CartProvider.tsx",
+    "frontend/src/state/cart.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
